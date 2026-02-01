@@ -4,12 +4,14 @@ An embedded Rust project for Xbox controller modding using an ESP32-C3 microcont
 
 ## Overview
 
-RustyZen is a no_std embedded application that:
+RustyZen is a no_std embedded application inspired by CronusZen that:
 - Interfaces with Xbox Series X/S controller test points via GPIO
 - Monitors D-pad Up button press
 - Automatically triggers X button for 510ms (optimized for NBA 2K perfect shot timing)
 - Displays status on an SSD1306 OLED display (128x64)
 - Originally written in C++, now rewritten in Rust
+
+This project is an open-source, DIY alternative to commercial controller modding devices, built with Rust for reliability and performance.
 
 ## Hardware Requirements
 
@@ -142,7 +144,9 @@ The project is configured for:
 - The timing (510ms) is specifically tuned for NBA 2K perfect shot mechanics
 - Ensure proper wiring and test point connections to avoid damaging your controller
 - Use at your own risk - modifying controllers may void warranties
+- Inspired by CronusZen
 
 ## References
 
 - [AcidMods Forum - XBX/XBS Controller PCB Scans, Traces and Info - 1914](https://acidmods.com/forum/index.php?topic=44711.0) - Test point documentation and schematics
+- CronusZen - Commercial controller modding device that inspired this project
